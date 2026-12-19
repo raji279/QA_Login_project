@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forgot Password</title><link rel="stylesheet" href="css/style.css"></head>
+<body><div class="card">
+  <h1>Forgot Password</h1><p class="subtitle">Enter your registered email</p>
+  <div id="message" class="message"></div>
+  <form id="forgotForm" novalidate>
+    <div class="field"><label for="email">Email</label><input type="text" id="email" placeholder="you@example.com"><div class="error" id="emailError"></div></div>
+    <button type="submit" id="resetBtn">Send Reset Link</button>
+  </form>
+  <div class="links"><a href="index.html" id="backLink">Back to login</a></div>
+</div>
+<script src="js/auth.js"></script>
+<script>document.getElementById('forgotForm').addEventListener('submit', handleForgot);</script>
+</body></html>

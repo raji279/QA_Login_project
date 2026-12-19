@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title><link rel="stylesheet" href="css/style.css"></head>
+<body><div class="card">
+  <h1>Create Account</h1><p class="subtitle">Fill in the details to register</p>
+  <div id="message" class="message"></div>
+  <form id="registerForm" novalidate>
+    <div class="field"><label for="fullName">Full Name</label><input type="text" id="fullName" placeholder="John Doe"><div class="error" id="fullNameError"></div></div>
+    <div class="field"><label for="email">Email</label><input type="text" id="email" placeholder="you@example.com"><div class="error" id="emailError"></div></div>
+    <div class="field"><label for="phone">Phone Number</label><input type="text" id="phone" placeholder="10-digit number"><div class="error" id="phoneError"></div></div>
+    <div class="field"><label for="password">Password</label><input type="password" id="password" placeholder="Minimum 8 characters"><div class="error" id="passwordError"></div></div>
+    <div class="field"><label for="confirmPassword">Confirm Password</label><input type="password" id="confirmPassword" placeholder="Re-enter password"><div class="error" id="confirmPasswordError"></div></div>
+    <button type="submit" id="registerBtn">Register</button>
+  </form>
+  <div class="links"><span>Already registered?</span><a href="index.html" id="loginLink">Login</a></div>
+</div>
+<script src="js/auth.js"></script>
+<script>document.getElementById('registerForm').addEventListener('submit', handleRegister);</script>
+</body></html>

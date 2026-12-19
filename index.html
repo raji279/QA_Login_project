@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title><link rel="stylesheet" href="css/style.css"></head>
+<body><div class="card">
+  <h1>Welcome Back</h1><p class="subtitle">Login to your account</p>
+  <div id="message" class="message"></div>
+  <form id="loginForm" novalidate>
+    <div class="field"><label for="email">Email</label><input type="text" id="email" placeholder="you@example.com"><div class="error" id="emailError"></div></div>
+    <div class="field"><label for="password">Password</label><input type="password" id="password" placeholder="Enter password"><div class="error" id="passwordError"></div></div>
+    <button type="submit" id="loginBtn">Login</button>
+  </form>
+  <div class="links"><a href="forgot.html" id="forgotLink">Forgot password?</a><a href="register.html" id="registerLink">Create account</a></div>
+</div>
+<script src="js/auth.js"></script>
+<script>document.getElementById('loginForm').addEventListener('submit', handleLogin);</script>
+</body></html>
